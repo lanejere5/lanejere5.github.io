@@ -3,10 +3,10 @@ title: Blog Bridge Test
 slug: blog-bridge-test
 date: 2026-12-14
 description: A throwaway post to check that Blog Bridge publishes from Obsidian to the Astro site.
-draft: true
+draft: false
 ---
 
-This post exists onl  to test publishing from Obsidian. It should never appear on the live site.
+Test post.
 
 ## Math
 
